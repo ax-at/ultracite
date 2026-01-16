@@ -25,6 +25,6 @@ const overrideRules = {
   "sort-vars": "off",
 };
 
-const config = Object.assign(plugin.configs.all.rules, overrideRules);
+const config = { ...plugin.configs.all.rules, ...overrideRules };
 
 export default config;
